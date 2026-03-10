@@ -1,0 +1,22 @@
+# Network Traffic Investigation
+
+## Objective
+Analyze network traffic to identify suspicious activity.
+
+## Tools Used
+Wireshark
+
+## Dataset
+Packet capture file (PCAP)
+
+## Findings
+- Suspicious domain observed
+- Repeated DNS requests
+- Potential malware communication
+
+## Indicators of Compromise
+IP:
+Domain:
+
+## Conclusion
+Traffic analysis suggests possible malicious activity.
